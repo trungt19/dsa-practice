@@ -1,0 +1,14 @@
+/Users/trungthai/Dev/dsa/ArraysBasics/bin/Debug/net10.0/ArraysBasics
+/Users/trungthai/Dev/dsa/ArraysBasics/bin/Debug/net10.0/ArraysBasics.deps.json
+/Users/trungthai/Dev/dsa/ArraysBasics/bin/Debug/net10.0/ArraysBasics.runtimeconfig.json
+/Users/trungthai/Dev/dsa/ArraysBasics/bin/Debug/net10.0/ArraysBasics.dll
+/Users/trungthai/Dev/dsa/ArraysBasics/bin/Debug/net10.0/ArraysBasics.pdb
+/Users/trungthai/Dev/dsa/ArraysBasics/obj/Debug/net10.0/ArraysBasics.GeneratedMSBuildEditorConfig.editorconfig
+/Users/trungthai/Dev/dsa/ArraysBasics/obj/Debug/net10.0/ArraysBasics.AssemblyInfoInputs.cache
+/Users/trungthai/Dev/dsa/ArraysBasics/obj/Debug/net10.0/ArraysBasics.AssemblyInfo.cs
+/Users/trungthai/Dev/dsa/ArraysBasics/obj/Debug/net10.0/ArraysBasics.csproj.CoreCompileInputs.cache
+/Users/trungthai/Dev/dsa/ArraysBasics/obj/Debug/net10.0/ArraysBasics.dll
+/Users/trungthai/Dev/dsa/ArraysBasics/obj/Debug/net10.0/refint/ArraysBasics.dll
+/Users/trungthai/Dev/dsa/ArraysBasics/obj/Debug/net10.0/ArraysBasics.pdb
+/Users/trungthai/Dev/dsa/ArraysBasics/obj/Debug/net10.0/ArraysBasics.genruntimeconfig.cache
+/Users/trungthai/Dev/dsa/ArraysBasics/obj/Debug/net10.0/ref/ArraysBasics.dll
